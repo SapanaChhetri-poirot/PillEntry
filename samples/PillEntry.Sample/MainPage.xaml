@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:pill="clr-namespace:Plugin.Maui.PillEntry;assembly=Plugin.Maui.PillEntry"
+             xmlns:local="clr-namespace:PillEntrySample"
+             x:Class="PillEntrySample.MainPage"
+             x:DataType="local:MainPage"
+             Title="PillEntry">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="24">
+
+            <VerticalStackLayout Spacing="8">
+                <Label Text="Tags" FontAttributes="Bold" />
+                <Border Padding="8,4" Stroke="#C8C8C8" StrokeShape="RoundRectangle 8">
+                    <pill:PillEntry Pills="{Binding Tags}"
+                                    Placeholder="Type a tag and press Enter"
+                                    PillAdded="OnPillAdded"
+                                    PillRemoved="OnPillRemoved" />
+                </Border>
+                <Label Text="{Binding TagSummary}" FontSize="12" />
+                <HorizontalStackLayout Spacing="8">
+                    <Button Text="Add in code" Clicked="OnAddInCodeClicked" />
+                    <Button Text="Clear" Clicked="OnClearClicked" />
+                </HorizontalStackLayout>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="8">
+                <Label Text="Comma or Enter creates a pill" FontAttributes="Bold" />
+                <Border Padding="8,4" Stroke="#C8C8C8" StrokeShape="RoundRectangle 8">
+                    <pill:PillEntry Separators=","
+                                    Placeholder="serial-1, serial-2, …"
+                                    Keyboard="Plain" />
+                </Border>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="8">
+                <Label Text="At most 3 pills, no duplicates, 12 characters each" FontAttributes="Bold" />
+                <Border Padding="8,4" Stroke="#C8C8C8" StrokeShape="RoundRectangle 8">
+                    <pill:PillEntry MaxPills="3"
+                                    AllowDuplicates="False"
+                                    MaxPillLength="12"
+                                    Placeholder="Up to 3 filters" />
+                </Border>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="8">
+                <Label Text="Custom style" FontAttributes="Bold" />
+                <Border Padding="8,4" Stroke="#C8C8C8" StrokeShape="RoundRectangle 8">
+                    <pill:PillEntry Pills="{Binding StyledPills}"
+                                    PillBackgroundColor="#512BD4"
+                                    PillTextColor="White"
+                                    PillBorderColor="#2B0B98"
+                                    PillBorderWidth="1"
+                                    PillCornerRadius="6"
+                                    PillPadding="12,6"
+                                    PillSpacing="8"
+                                    PillFontSize="13" />
+                </Border>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="8">
+                <Label Text="Read-only" FontAttributes="Bold" />
+                <Border Padding="8,4" Stroke="#C8C8C8" StrokeShape="RoundRectangle 8">
+                    <pill:PillEntry Pills="{Binding StyledPills}" IsReadOnly="True" />
+                </Border>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="4">
+                <Label Text="Events" FontAttributes="Bold" />
+                <Label x:Name="EventLog" FontSize="12" />
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
