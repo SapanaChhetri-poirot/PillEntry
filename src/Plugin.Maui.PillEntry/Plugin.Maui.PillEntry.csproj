@@ -18,13 +18,13 @@
 	<PropertyGroup>
 		<PackageId>Plugin.Maui.PillEntry</PackageId>
 		<Version>1.0.0-preview.1</Version>
-		<Authors>Bajra Technologies</Authors>
+		<Authors>Sapana Chhetri</Authors>
 		<Company>Bajra Technologies</Company>
 		<Description>A .NET MAUI Entry for Android and iOS that turns typed text into pill-shaped labels when the user presses Enter.</Description>
 		<PackageTags>maui;entry;chip;tag;token;pill</PackageTags>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
-		<PackageProjectUrl>https://github.com/OWNER/Plugin.Maui.PillEntry</PackageProjectUrl>
-		<RepositoryUrl>https://github.com/OWNER/Plugin.Maui.PillEntry</RepositoryUrl>
+		<PackageProjectUrl>https://git.bajratechnologies.com/SapanaChhetri/pillentry</PackageProjectUrl>
+		<RepositoryUrl>https://git.bajratechnologies.com/SapanaChhetri/pillentry</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
 		<PackageReadmeFile>README.md</PackageReadmeFile>
 		<PackageIcon Condition="Exists('..\..\icon.png')">icon.png</PackageIcon>
